@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scrollbar-color: #354A37 #e5e7eb; /* thumb color | track color */
+            scrollbar-width: thin;
+        }
+        
+        body{
+            height: 100vh;
+            width: 100%;
+            background: #F5F2E9;
+        }
+        nav{
+            height: 13%;
+            width: 100%;
+            color: #eaffc8;
+            background: #354A37;
+            text-align: center;
+            line-height: 40px;
+            padding-top: 10px;
+        }
+        .con{
+            height: 87%;
+            width: 100%;
+        }
+        #top{
+            padding-top: 10px;
+            color: #1e2d20;
+        }
+        .boxes {
+            height: 13vh;
+            width: 85%;
+            /* border: 1px solid black; */
+            margin: 20px 100px;
+            overflow-x: scroll;
+            overflow-y: hidden;
+        }
+
+        ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+        
+        li {
+            height: 80px;
+            width: 120px;
+            /* height: 75px; */
+            background: #dddddd;
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        a {
+            text-decoration: none;
+            color: #354A37;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        li:hover{
+            background: #354A37;
+            color: #dddddd;
+        }
+        #unique{
+            background: #354A37;
+            color: #dddddd;
+        }
+        .terminals{
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+        .term1{
+            height: 70vh;
+            width: 43%;
+            background: #1e2d20;
+            border-radius: 5%;
+
+        }
+        .term2{
+            height: 70vh;
+            width: 43%;
+            border-radius: 5%;
+            /* border: 2px solid black; */
+            display: flex;
+            justify-content: space-between;
+            flex-direction: column;
+            align-items: center;
+        }
+        footer{
+            margin-top: 100px;
+            height: 10vh;
+            width: 100%;
+            background: #354A37;
+        }
+        h2{
+            padding-top: 25px;
+            color: #eaffc8;
+        }
+        .icons{
+            color: #eaffc8;
+            padding-left: 750px;
+        }
+        .ques{
+            /* height: 20px; */
+            width: 86%;
+            margin-left: 100px;
+            margin-bottom: 20px;
+            /* border: 1px dotted #354A37;
+            border-radius: 10px; */
+            font-size: 1.2rem;
+        }
+        pre{
+            font-size: 1.15rem;
+            color: #dddddd;
+            font-weight: lighter;
+        }
+        .input{
+            border-radius: 3%;
+            height: 28%;
+            width: 100%;
+            background: #415b44;
+        }
+        .output{
+            border-radius: 3%;
+            height: 69%;
+            width: 100%;
+            background: #415b44;
+        }
+        footer a{
+            color: #dddddd;
+        }
+    
+        /* Navigation alignment and automatic horizontal positioning */
+        .boxes {
+            width: min(85%, 1200px);
+            margin: 20px auto;
+            overflow-x: auto;
+            overflow-y: hidden;
+            scroll-behavior: smooth;
+            scroll-padding-inline: 12px;
+            scroll-padding-right: 32vw;
+        }
+        ul {
+            display: flex;
+            width: max-content;
+            min-width: 100%;
+            gap: 20px;
+            padding-right: 32vw;
+        }
+        .boxes ul a {
+            display: block;
+            flex: 0 0 auto;
+        }
+        .boxes li {
+            flex: 0 0 120px;
+            scroll-margin-inline: 12px;
+            scroll-margin-left: 32vw;
+        }
+        @media (max-width: 700px) {
+            .boxes {
+                width: 92%;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+    <nav>
+        <h1>Linux Practical Assignments</h1>
+        <h3>Made By - Bhumi Pundhir</h3>
+    </nav>
+    
+    <div class="con">
+        <!-- <h3 id="top" align="center">Explore all my 12 Assignments</h3> -->
+        <div class="boxes">
+            <ul>
+                <a href="../index.html"><li id="nav01">01</li></a>
+                <a href="assi2.html"><li id="nav02">02</li></a>
+                <a href="assi3.html"><li id="nav03">03</li></a>
+                <a href="assi4.html"><li id="nav04">04</li></a>
+                <a href="assi5.html"><li id="nav05">05</li></a>
+                <a href="assi6.html"><li id="nav06">06</li></a>
+                <a href="assi7.html"><li id="nav07">07</li></a>
+                <a href="assi8.html"><li id="nav08">08</li></a>
+                <a href="assi9.html"><li id="nav09">09</li></a>
+                <a href="assi10.html"><li id="nav10">10</li></a>
+                <a href="assi11.html"><li id="nav11">11</li></a>
+                <a href="assi12.html"><li id="nav12">12</li></a>
+            </ul>
+        </div>
+
+        <div class="ques">
+            <h4>Question 5) Write a shell script to accept an operator and two numbers from the user and display result accordingly.</h4>
+        </div>
+
+        <div class="terminals">
+            <div class="term1"> 
+                <h2 align="center">CODE-</h2>
+            <pre>
+
+    echo "Enter First Number"
+    read a
+
+    echo "Enter Second Number"
+    read b
+
+    echo "Enter Operator (+,-,/,*)"
+    read op
+
+    case $op in
+        +)
+            result=$((a+b))
+            ;;
+        -)
+            result=$((a-b))
+            ;;
+        /)
+            result=$((a/b))
+            ;;
+        \*)
+            result=$((a*b))
+            ;;
+        *)
+            echo "Invalid Operator"
+            ;;
+    esac
+
+    echo "Result for ($op) is $result"
+            </pre>
+            </div>
+            <div class="term2">
+
+                <div class="input">
+                    <h2 align="center">INPUT-</h2>
+                    <pre>
+                        
+    12
+    10
+    +
+                    </pre>
+                </div>
+                <div class="output">
+                    <h2 align="center">OUTPUT-</h2>
+                    <pre>
+
+    Enter First Number
+    12
+    Enter Second Number
+    10
+    Enter Operator (+,-,/,*)
+    +
+    Result for (+) is 22
+                    </pre>
+    
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <h2 align="center">Made By Bhumi Pundhir</h2>
+        <div class="icons">
+            <a href="https://github.com/bhumipundhir"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.linkedin.com/in/bhumi-pundhir-1318a6426/"><i class="fab fa-github"></i></a>
+        </div>
+    </footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const nav = document.querySelector(".boxes");
+    if (!nav) return;
+    const file = window.location.pathname.split("/").pop().toLowerCase();
+    const match = file.match(/^assi(\d+)\.html$/);
+    const current = match ? Number(match[1]) : 1;
+    const item = document.getElementById("nav" + String(current).padStart(2, "0"));
+    if (!item) return;
+    const targetLeft = item.offsetLeft - (nav.clientWidth - item.offsetWidth) / 2;
+    nav.scrollTo({ left: Math.max(0, Math.min(targetLeft, nav.scrollWidth - nav.clientWidth)), top: 0, behavior: "smooth" });
+});
+</script>
+</body>
+</html>
