@@ -287,18 +287,5 @@
         </div>
     </footer>
 
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-    const nav = document.querySelector(".boxes");
-    if (!nav) return;
-    const file = window.location.pathname.split("/").pop().toLowerCase();
-    const match = file.match(/^assi(\d+)\.html$/);
-    const current = match ? Number(match[1]) : 1;
-    const item = document.getElementById("nav" + String(current).padStart(2, "0"));
-    if (!item) return;
-    const targetLeft = item.offsetLeft - (nav.clientWidth - item.offsetWidth) / 2;
-    nav.scrollTo({ left: Math.max(0, Math.min(targetLeft, nav.scrollWidth - nav.clientWidth)), top: 0, behavior: "smooth" });
-});
-</script>
 </body>
 </html>
